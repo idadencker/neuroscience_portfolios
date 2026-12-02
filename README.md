@@ -1,4 +1,4 @@
-# Advanced Cognitive Neuroscience Portfolio Exam 2025
+# Advanced Cognitive Neuroscience Portfolio Exam 2024
 
 This repository holds code for portfolio 2+3. 
 
